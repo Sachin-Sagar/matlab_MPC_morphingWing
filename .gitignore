@@ -1,0 +1,19 @@
+# MATLAB Generated Files
+*.asv
+*.slxc
+*.slxp
+slprj/
+*_ert_rtw/
+*.mex*
+*.log
+*.p
+*.p.lock
+
+# Project specific ignores
+# Add any large data files or generated results here
+# *.mat 
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
